@@ -1,7 +1,8 @@
 ### Server-Side Request Forgery
+### Definition
 It is a web application attack that allows an attacker to manipulate a server into making unintended request to internal or external resources.
 
-Core Requirement
+### Core Requirement
 - Where there you found URL parameter in request
 
 Legal URL: https://test.com
@@ -22,3 +23,13 @@ https://localhost:8080
 ### Blind SSRF
 - Out of band detection
 	Using burp collaborator to check if server make any request. Minor change
+
+### Bypasses
+| Representation     | Meaning                          |
+| ------------------ | -------------------------------- |
+| `127.0.0.1`        | IPv4 loopback                    |
+| `localhost`        | Local hostname                   |
+| `::1`              | IPv6 loopback                    |
+| `0:0:0:0:0:0:0:1`  | Expanded IPv6 loopback           |
+| `127.0.0.1.nip.io` | Hostname resolving to loopback   |
+| `127.1`            | Noncanonical IPv4 representation |

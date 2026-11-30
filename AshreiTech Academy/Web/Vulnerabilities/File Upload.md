@@ -10,7 +10,7 @@ A file upload vulnerability occurs when a web application allow users to upload 
 	It is not readable as it is in binary format
 
 ### Achieve
-File upload can provide RCE (Reverse Code Execution) / Web shell / Reverse shell
+File upload can provide RCE (Remote Code Execution) / Web shell / Reverse shell
 
 ### Core Requirement
 We need to know the uploaded file path in order to execute it
