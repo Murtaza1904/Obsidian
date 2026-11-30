@@ -1,6 +1,6 @@
 1. Sensitive Data in GET Method
 2. HTTP Response Status Code Mismatch
-3. Server Confusion Vulnerability (Wrong HTTP Method)
+3. Server Confusion (Wrong HTTP Method)
 4. Server IP Exposed (WAF Bypass)
 5. Enabled Directory Listing
 6. Unencrypted Communication

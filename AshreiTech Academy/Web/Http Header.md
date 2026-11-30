@@ -22,3 +22,8 @@
 - x-content-type-options
 - strict-transport-security
 - referrer-policy
+
+CLI Tool
+```
+humble -u https://example.com
+```

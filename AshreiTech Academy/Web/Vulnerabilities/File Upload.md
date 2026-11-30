@@ -26,7 +26,14 @@ We need to know the uploaded file path in order to execute it
 - Server side validation
 	- Change file extension like php2 etc (Black list validation)
 	- Change file double extension like shell.php.jpeg, shell.jpeg.php (White list validation)
-	- Add null bytes in extension like shell.php\00.jpeg
+	- Add null bytes in extension like `shell.php\00.jpeg`
 	- Case sensitive extension like Php, pHp, PHP
 	- Trailing character like shell.php\n.jpeg
 	- **polyglot file upload attack** is when an attacker uploads a single file disguised to look like a safe file (such as an image) while secretly containing hidden code (such as PHP or JavaScript) inside it.
+
+### Tool
+exiftool
+```
+exiftool -Comment="<?php echo 'START ' . file_get_contents('/home/carlos/secret') . ' END'; ?>" image.jpeg -o polyglot.php
+
+```

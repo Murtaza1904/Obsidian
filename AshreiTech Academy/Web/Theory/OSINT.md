@@ -142,6 +142,8 @@ Netcraft is a website that give info of the website.
 
 Wappalyzer is a browser extension that tells website tech stack.
 
+Retire.js is a browser extension that tells if website is running vulnerable JavaScript version
+
 Whatweb is a CLI based tool that tells website tech stack.
 ```
 whatweb <Domain name>
