@@ -21,9 +21,9 @@ ffuf -u https://localhost:8880/FUZZ -w /usr/share/seclists/Discovery/Web-Content
 | 9    | Verbose Error Handling / Improper Error Handling |
 | 10   | Debug Mode Enabled                               |
 | 11   | Improper Exception Handling                      |
-- humble CLI tool
+- shcheck CLI tool
 ```
-humble -u https://localhost:8880
+shcheck.py https://localhost:8880 -d
 ```
 ### **Phase 3: SSL/TLS & Communication Security**
 | S.no | Vulnerability                          |
@@ -51,7 +51,7 @@ sslscan https://localhost:8880
 | S.no | Vulnerability                     |
 | ---- | --------------------------------- |
 | 24   | Missing HTTPOnly & Secure Flags   |
-| 25   | Session ID in URL (GET Parameter) |
+| 25   | Session ID store in local storage |
 | 26   | Predictable or Weak Session IDs   |
 | 27   | Session Fixation                  |
 | 28   | Missing Session Expiry            |
