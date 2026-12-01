@@ -1,17 +1,22 @@
 ### **Phase 1: Reconnaissance & Information Gathering**
-| S.no | Vulnerability                            |
-| ---- | ---------------------------------------- |
-| 1    | Information Disclosure / Banner Grabbing |
-| 2    | Vulnerable & Outdated Components         |
-| 3    | Vulnerable JavaScript Libraries          |
-| 4    | Server IP Exposed (Potential WAF Bypass) |
-| 5    | Enabled Directory Listing                |
+| S.no | Vulnerability                                                                         |
+| ---- | ------------------------------------------------------------------------------------- |
+| 1    | Information Disclosure / Banner Grabbing                                              |
+| 2    | Vulnerable & Outdated Components                                                      |
+| 3    | Vulnerable JavaScript Libraries                                                       |
+| 4    | Server IP Exposed (Potential WAF Bypass)                                              |
+| 5    | Enabled Directory Listing , upload file using put method, sensitive data been exposed |
 - Wappalyzer browser extension
 - Retire.js browser extension
 - ffuf CLI tool
 ```
-ffuf -u https://localhost:8880/FUZZ -w /usr/share/seclists/Discovery/Web-Content/common.txt
+ffuf -u https://localhost:8880/FUZZ -w /usr/share/seclists/Discovery/Web-Content/common.txt -mc 200,301,302,403 -t 50
 ```
+- gobuster CLI tool
+```
+gobuster dir -u https://127.0.0.1:8880/ -w /usr/share/seclists/Discovery/Web-Content/common.txt -k
+```
+- feroxbuster CLI tool
 ### **Phase 2: Server & Security Configuration Testing**
 | S.no | Vulnerability                                    |
 | ---- | ------------------------------------------------ |
@@ -47,6 +52,10 @@ sslscan https://localhost:8880
 | 21   | Password Reset Without Old Password |
 | 22   | Post Reset Session Behavior         |
 | 23   | OTP Bypass                          |
+- SQL map
+```
+sqlmap -u "https://127.0.0.1:8880/page.php?id=1" -D database_name --tables
+```
 ### **Phase 5: Session Management Testing**
 | S.no | Vulnerability                     |
 | ---- | --------------------------------- |
@@ -69,7 +78,7 @@ sslscan https://localhost:8880
 | 34   | CSRF Attack                            |
 | 35   | MFA Enforcement / Authorization Bypass |
 ### **Phase 8: Advanced Vulnerability Testing**
-| S.no | Vulnerability               |
-| ---- | --------------------------- |
-| 36   | SSRF Attack                 |
-| 37   | File Upload Vulnerabilities |
+| S.no | Vulnerability             |
+| ---- | ------------------------- |
+| 36   | SSRF Attack               |
+| 37   | File Upload Vulnerability |

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Web/Vulnerabilities/Guide/Sequence.md",
+                "file": "Web/Vulnerabilities/XSS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sequence"
+              "title": "XSS"
             }
           }
         ]
@@ -187,28 +187,28 @@
   },
   "active": "d3668c0c38f45261",
   "lastOpenFiles": [
-    "Web/Http Header.md",
+    "Web/Theory/Pages/Forgot Password.md",
     "Web/Vulnerabilities/Guide/Sequence.md",
+    "Web/Vulnerabilities/SQL Injection.md",
+    "Web/Theory/OSINT.md",
+    "Web/Theory/Session.md",
+    "Web/Theory/Testing Types.md",
+    "Web/Http Header.md",
     "Linux.md",
     "Web/Theory/Subdomain Enumeration.md",
-    "Web/Theory/OSINT.md",
-    "Web/Theory/Testing Types.md",
     "Web/Burp Suit.md",
     "Web/Validation.md",
     "Web/Http Status Code.md",
     "Web/Http Method.md",
     "Tools/nikto.md",
-    "Web/Theory/Session.md",
     "Web/Vulnerabilities/Guide/List.md",
     "Web/Vulnerabilities/Guide",
     "Web/Vulnerabilities/File Upload.md",
     "Web/Theory/Pages/Login.md",
     "Web/Vulnerabilities/SSRF.md",
     "Web/Vulnerabilities/IDOR.md",
-    "Web/Vulnerabilities/SQL Injection.md",
     "Web/Vulnerabilities/XSS.md",
     "Web/Vulnerabilities/OTP.md",
-    "Web/Theory/Pages/Forgot Password.md",
     "Web/Vulnerabilities/CSRF.md",
     "Web/Vulnerabilities/Captcha.md",
     "Web/Vulnerabilities/Rate Limiting.md",

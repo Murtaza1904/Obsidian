@@ -14,7 +14,7 @@ XSS vulnerability is test where input reflect on the web page.
 ### Types
 - Reflected XSS / Non persistent
 	Malicious JavaScript is included in a request and reflected in the server's response.
-- Stored XSS / Persistent
+- Stored XSS / Persistent / Second order XSS
 	The malicious script is permanently store on the server and serve to other users
 - Dom-Based XSS
 	Client-side JavaScript processes untrusted input unsafely, causing script execution in the browser.
