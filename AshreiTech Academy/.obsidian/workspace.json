@@ -11,14 +11,12 @@
             "id": "edbd13c3c9ed1cd2",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "Web/Vulnerabilities/Guide/Sequence.md",
-                "mode": "source",
-                "source": false
+                "file": "Web/Labs/Web1 Solution.pdf"
               },
-              "icon": "lucide-file",
-              "title": "Sequence"
+              "icon": "lucide-file-text",
+              "title": "Web1 Solution"
             }
           }
         ]
@@ -187,8 +185,14 @@
   },
   "active": "edbd13c3c9ed1cd2",
   "lastOpenFiles": [
-    "Web/Vulnerabilities/SSRF.md",
     "Web/Vulnerabilities/Guide/Sequence.md",
+    "Web/Labs/Web1 Solution.pdf",
+    "Web/Labs",
+    "Web/Validation.md",
+    "Web/Http Status Code.md",
+    "Web/Http Method.md",
+    "Web/Http Header.md",
+    "Web/Vulnerabilities/SSRF.md",
     "Web/Vulnerabilities/SQL Injection.md",
     "Web/Vulnerabilities/Captcha.md",
     "Web/Vulnerabilities/OTP.md",
@@ -198,13 +202,9 @@
     "Web/Theory/Pages/Forgot Password.md",
     "Web/Theory/Session.md",
     "Web/Theory/Testing Types.md",
-    "Web/Http Header.md",
     "Linux.md",
     "Web/Theory/Subdomain Enumeration.md",
     "Web/Burp Suit.md",
-    "Web/Validation.md",
-    "Web/Http Status Code.md",
-    "Web/Http Method.md",
     "Tools/nikto.md",
     "Web/Vulnerabilities/Guide/List.md",
     "Web/Vulnerabilities/Guide",
@@ -213,7 +213,6 @@
     "Web/Vulnerabilities/IDOR.md",
     "Web/Vulnerabilities/CSRF.md",
     "Web/Vulnerabilities/Rate Limiting.md",
-    "Web/Vulnerabilities/Broken Access Control.md",
     "Web/Theory/Vulnerabilities",
     "Web/Theory/Pages",
     "Pasted image 20261118130421.png",
