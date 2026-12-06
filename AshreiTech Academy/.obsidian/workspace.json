@@ -13,10 +13,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "Web/Labs/Web1 Solution.pdf"
+                "file": "Web/Labs/Web2 Solution.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "Web1 Solution"
+              "title": "Web2 Solution"
             }
           }
         ]
@@ -185,14 +185,18 @@
   },
   "active": "edbd13c3c9ed1cd2",
   "lastOpenFiles": [
+    "Web/Vulnerabilities/SSRF.md",
+    "Web/Labs/Web2 Solution.pdf",
+    "Web/Vulnerabilities/CSRF.md",
+    "Web/Vulnerabilities/File Upload.md",
     "Web/Vulnerabilities/Guide/Sequence.md",
     "Web/Labs/Web1 Solution.pdf",
+    "Web/Vulnerabilities/Guide/List.md",
     "Web/Labs",
     "Web/Validation.md",
     "Web/Http Status Code.md",
     "Web/Http Method.md",
     "Web/Http Header.md",
-    "Web/Vulnerabilities/SSRF.md",
     "Web/Vulnerabilities/SQL Injection.md",
     "Web/Vulnerabilities/Captcha.md",
     "Web/Vulnerabilities/OTP.md",
@@ -206,12 +210,9 @@
     "Web/Theory/Subdomain Enumeration.md",
     "Web/Burp Suit.md",
     "Tools/nikto.md",
-    "Web/Vulnerabilities/Guide/List.md",
     "Web/Vulnerabilities/Guide",
-    "Web/Vulnerabilities/File Upload.md",
     "Web/Theory/Pages/Login.md",
     "Web/Vulnerabilities/IDOR.md",
-    "Web/Vulnerabilities/CSRF.md",
     "Web/Vulnerabilities/Rate Limiting.md",
     "Web/Theory/Vulnerabilities",
     "Web/Theory/Pages",
