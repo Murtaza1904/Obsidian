@@ -36,3 +36,4 @@
 36. CSRF Attack
 37. SSRF Attack
 38. File Upload Vulnerabilities
+39. Unrestricted File upload

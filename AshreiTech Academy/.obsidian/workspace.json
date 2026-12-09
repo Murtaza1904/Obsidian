@@ -4,19 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "85e6fafd26547b70",
+        "id": "791e563ab750871a",
         "type": "tabs",
         "children": [
           {
-            "id": "edbd13c3c9ed1cd2",
+            "id": "8194888b7984265f",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "Web/Labs/Web2 Solution.pdf"
+                "file": "Web/Vulnerabilities/Guide/Sequence.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "Web2 Solution"
+              "icon": "lucide-file",
+              "title": "Sequence"
             }
           }
         ]
@@ -183,37 +185,38 @@
       "bases:Create new base": false
     }
   },
-  "active": "edbd13c3c9ed1cd2",
+  "active": "8194888b7984265f",
   "lastOpenFiles": [
-    "Web/Vulnerabilities/SSRF.md",
-    "Web/Labs/Web2 Solution.pdf",
-    "Web/Vulnerabilities/CSRF.md",
-    "Web/Vulnerabilities/File Upload.md",
+    "Web/Vulnerabilities/XSS.md",
+    "Web/Vulnerabilities/Rate Limiting.md",
     "Web/Vulnerabilities/Guide/Sequence.md",
-    "Web/Labs/Web1 Solution.pdf",
+    "Tools/john the ripper.md",
+    "Tools/hydra.md",
     "Web/Vulnerabilities/Guide/List.md",
+    "Services/FTP.md",
+    "Tools/nikto.md",
+    "Services/HTTP.md",
+    "Tools/nmap.md",
+    "Tools/autorecon.md",
+    "Services/SNMP.md",
+    "Services/SSH.md",
+    "Web/Theory/Pages/Login.md",
+    "Web/Vulnerabilities/File Upload.md",
+    "Web/Vulnerabilities/SQL Injection.md",
+    "Web/Labs/Web2 Solution.pdf",
+    "Web/Vulnerabilities/SSRF.md",
+    "Web/Vulnerabilities/CSRF.md",
+    "Web/Labs/Web1 Solution.pdf",
     "Web/Labs",
     "Web/Validation.md",
     "Web/Http Status Code.md",
     "Web/Http Method.md",
     "Web/Http Header.md",
-    "Web/Vulnerabilities/SQL Injection.md",
     "Web/Vulnerabilities/Captcha.md",
     "Web/Vulnerabilities/OTP.md",
-    "Tools/nmap.md",
     "Web/Theory/OSINT.md",
-    "Web/Vulnerabilities/XSS.md",
     "Web/Theory/Pages/Forgot Password.md",
-    "Web/Theory/Session.md",
-    "Web/Theory/Testing Types.md",
-    "Linux.md",
-    "Web/Theory/Subdomain Enumeration.md",
-    "Web/Burp Suit.md",
-    "Tools/nikto.md",
     "Web/Vulnerabilities/Guide",
-    "Web/Theory/Pages/Login.md",
-    "Web/Vulnerabilities/IDOR.md",
-    "Web/Vulnerabilities/Rate Limiting.md",
     "Web/Theory/Vulnerabilities",
     "Web/Theory/Pages",
     "Pasted image 20261118130421.png",

